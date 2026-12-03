@@ -1,0 +1,11 @@
+services:
+  pdf-ki-duniya:
+    build: .
+    container_name: pdf-ki-duniya
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PKD_DATA_DIR=/app/data
+    restart: unless-stopped
