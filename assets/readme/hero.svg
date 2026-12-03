@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <linearGradient id="background" x1="30" y1="20" x2="1160" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171B2D"/>
+      <stop offset="1" stop-color="#29233A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="90" x2="480" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF756E"/>
+      <stop offset="1" stop-color="#E5322D"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF8F7"/>
+      <stop offset="1" stop-color="#F5F5FA"/>
+    </linearGradient>
+    <filter id="shadow" x="555" y="52" width="610" height="456" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.02 0 0 0 0 0.08 0 0 0 0.28 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="520" rx="28" fill="url(#background)"/>
+  <circle cx="1054" cy="68" r="224" fill="#E5322D" fill-opacity=".08"/>
+  <circle cx="1054" cy="68" r="154" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="87" cy="468" r="170" fill="#6256A6" fill-opacity=".12"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="76" y="72" width="206" height="34" rx="17" fill="#FFFFFF" fill-opacity=".09" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <circle cx="96" cy="89" r="5" fill="#FF756E"/>
+    <text x="111" y="94" fill="#E9E8F0" font-size="12" font-weight="700" letter-spacing="1.5">YOUR PDF WORKSPACE</text>
+
+    <text x="76" y="178" fill="#FFFFFF" font-size="55" font-weight="750" letter-spacing="-2">PDF tools,</text>
+    <text x="76" y="242" fill="#FFFFFF" font-size="55" font-weight="750" letter-spacing="-2">all in one</text>
+    <text x="76" y="306" fill="#FF817B" font-size="55" font-weight="750" letter-spacing="-2">place.</text>
+
+    <text x="79" y="355" fill="#D3D2DE" font-size="17">Edit, convert, organize, and protect your documents</text>
+    <text x="79" y="382" fill="#D3D2DE" font-size="17">with a toolkit you can run and host yourself.</text>
+
+    <rect x="78" y="422" width="178" height="42" rx="10" fill="url(#accent)"/>
+    <path d="M101 443h15m-6-6 6 6-6 6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="128" y="448" fill="#FFFFFF" font-size="14" font-weight="700">Explore the toolkit</text>
+
+    <circle cx="289" cy="443" r="4" fill="#67D6A0"/>
+    <text x="302" y="448" fill="#D3D2DE" font-size="13">Self-hosted. Built for your workflow.</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="584" y="80" width="535" height="368" rx="20" fill="#FFFFFF"/>
+    <path d="M604 80h495a20 20 0 0 1 20 20v40H584v-40a20 20 0 0 1 20-20Z" fill="#FAFAFC"/>
+    <circle cx="610" cy="110" r="5" fill="#FF7772"/>
+    <circle cx="628" cy="110" r="5" fill="#FFC66D"/>
+    <circle cx="646" cy="110" r="5" fill="#69C893"/>
+    <rect x="731" y="99" width="240" height="22" rx="11" fill="#F0F0F5"/>
+    <text x="821" y="114" fill="#777985" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10">pdf-ki-duniya / workspace</text>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <rect x="610" y="156" width="172" height="266" rx="12" fill="#F8F8FB"/>
+      <rect x="627" y="174" width="22" height="22" rx="6" fill="#E5322D"/>
+      <path d="M633 179h7l5 5v8h-12v-13Z" fill="#FFFFFF"/>
+      <text x="658" y="189" fill="#30313A" font-size="14" font-weight="700">PDF Ki Duniya</text>
+      <text x="627" y="224" fill="#8A8B96" font-size="10" font-weight="700" letter-spacing="1">YOUR TOOLS</text>
+
+      <rect x="623" y="238" width="145" height="33" rx="8" fill="#FDEDEC"/>
+      <rect x="634" y="247" width="14" height="14" rx="4" fill="#E5322D"/>
+      <text x="657" y="259" fill="#B52723" font-size="11" font-weight="700">Organize PDF</text>
+      <text x="641" y="293" fill="#5D5E68" font-size="11">Convert files</text>
+      <text x="641" y="321" fill="#5D5E68" font-size="11">Edit documents</text>
+      <text x="641" y="349" fill="#5D5E68" font-size="11">Protect &amp; sign</text>
+      <text x="641" y="377" fill="#5D5E68" font-size="11">AI &amp; workflows</text>
+      <circle cx="634" cy="289" r="4" fill="#5B8DEF"/>
+      <circle cx="634" cy="317" r="4" fill="#9165D9"/>
+      <circle cx="634" cy="345" r="4" fill="#23A26D"/>
+      <circle cx="634" cy="373" r="4" fill="#E7A432"/>
+
+      <text x="805" y="173" fill="#30313A" font-size="18" font-weight="700">What would you like to do?</text>
+      <text x="805" y="193" fill="#858691" font-size="11">Choose a tool to get started with your file.</text>
+
+      <rect x="805" y="212" width="136" height="88" rx="11" fill="url(#tile)" stroke="#E8E8EF"/>
+      <rect x="818" y="225" width="28" height="28" rx="8" fill="#FDEDEC"/>
+      <path d="M825 234h14m-14 5h14m-14 5h9" stroke="#E5322D" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="818" y="274" fill="#33333B" font-size="12" font-weight="700">Merge PDF</text>
+      <text x="818" y="289" fill="#888995" font-size="9">Combine documents</text>
+
+      <rect x="953" y="212" width="136" height="88" rx="11" fill="url(#tile)" stroke="#E8E8EF"/>
+      <rect x="966" y="225" width="28" height="28" rx="8" fill="#EAF2FF"/>
+      <path d="M973 239h14m-7-7v14m-7-7 7-7 7 7" stroke="#477AE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="966" y="274" fill="#33333B" font-size="12" font-weight="700">Compress</text>
+      <text x="966" y="289" fill="#888995" font-size="9">Reduce file size</text>
+
+      <rect x="805" y="312" width="136" height="88" rx="11" fill="url(#tile)" stroke="#E8E8EF"/>
+      <rect x="818" y="325" width="28" height="28" rx="8" fill="#F3EDFF"/>
+      <path d="m825 339 4 4 9-10" stroke="#8555CD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="818" y="374" fill="#33333B" font-size="12" font-weight="700">Sign PDF</text>
+      <text x="818" y="389" fill="#888995" font-size="9">Add your signature</text>
+
+      <rect x="953" y="312" width="136" height="88" rx="11" fill="url(#tile)" stroke="#E8E8EF"/>
+      <rect x="966" y="325" width="28" height="28" rx="8" fill="#E8F7EF"/>
+      <path d="M973 331h13v16h-13zM976 336h7m-7 4h7m-7 4h4" stroke="#248B59" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="966" y="374" fill="#33333B" font-size="12" font-weight="700">Convert PDF</text>
+      <text x="966" y="389" fill="#888995" font-size="9">Change file format</text>
+    </g>
+  </g>
+</svg>
